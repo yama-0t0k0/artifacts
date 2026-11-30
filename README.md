@@ -39,6 +39,7 @@
 | 📸 forAgent スクリーンショット撮影パネル | https://yama-0t0k0.github.io/artifacts/tools/screenshot-audit-launcher/ | 🔒 |
 | 🌕 forAgent 月次まとめ 2026-10（10/01〜10/31）— 3D | https://yama-0t0k0.github.io/artifacts/digests/2026-10/ | 🔒 |
 | 🌕 forAgent 月次まとめ 2026-09（09/01〜09/30）— 3D | https://yama-0t0k0.github.io/artifacts/digests/2026-09/ | 🔒 |
+| 🪐 forAgent 週次まとめ 2026-W48（11/23〜11/29）— 3D | https://yama-0t0k0.github.io/artifacts/digests/2026-W48/ | 🔒 |
 | 🪐 forAgent 週次まとめ 2026-W47（11/16〜11/22）— 3D | https://yama-0t0k0.github.io/artifacts/digests/2026-W47/ | 🔒 |
 | 🪐 forAgent 週次まとめ 2026-W46（11/09〜11/15）— 3D | https://yama-0t0k0.github.io/artifacts/digests/2026-W46/ | 🔒 |
 <!-- CALENDAR_ROW:lat-ceo-meeting-calendar -->
@@ -122,8 +123,10 @@ artifacts/
 │   │   └── index.html               月次まとめ 2026-10 — 3D惑星図＋SVG図解（🔒）
 │   ├── 2026-W46/
 │   │   └── index.html               週次まとめ 2026-W46 — 3D惑星図＋SVG図解（🔒）
-│   └── 2026-W47/
-│       └── index.html               週次まとめ 2026-W47 — 3D惑星図＋SVG図解（🔒）
+│   ├── 2026-W47/
+│   │   └── index.html               週次まとめ 2026-W47 — 3D惑星図＋SVG図解（🔒）
+│   └── 2026-W48/
+│       └── index.html               週次まとめ 2026-W48 — 3D惑星図＋SVG図解（🔒）
 ├── calendars/                        個人スケジュール系カレンダー（レポート/ドキュメント/ツールとは別カテゴリ）
 <!-- CALENDAR_TREE:lat-ceo-meeting-calendar -->
 │   └── 2026-12-lat-ceo-meeting-calendar/
