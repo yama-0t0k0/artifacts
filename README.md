@@ -9,6 +9,7 @@
 | コンテンツ | URL | 保護 |
 |---|---|---|
 | ◈ CAREER ORBIT — LaT 3D Landing Page | https://yama-0t0k0.github.io/artifacts/lp/career-orbit/ | 🔒 |
+| ▶ 要件定義書 モーションスライド — 生涯キャリアSNS | https://yama-0t0k0.github.io/artifacts/infographic/requirements-motion-slides/ | 🔒 |
 | ◈ MODULE ATLAS — Modular Monolith 3D | https://yama-0t0k0.github.io/artifacts/infographic/modular-monolith/ | 🔒 |
 | ◈ Invitation Orbit — 招待制登録フロー 3D | https://yama-0t0k0.github.io/artifacts/infographic/registration-flow/ | 🔒 |
 | ◈ Career Universe — 開発基本情報 3D | https://yama-0t0k0.github.io/artifacts/infographic/dev-basicinfo/ | 🔒 |
@@ -61,6 +62,7 @@ artifacts/
 │   ├── registration-flow/index.html  招待制登録フロー Three.js 3D（🔒）
 │   ├── dev-basicinfo/index.html  開発基本情報 Three.js 3D（🔒）
 │   ├── autonomous-costsave/index.html  Direct Mode Three.js 3Dインフォグラフィック（🔒）
+│   ├── requirements-motion-slides/index.html  要件定義書 モーションスライド・20枚自動再生（🔒）
 │   └── index.html                   法人ユーザーアプリ 仕様インフォグラフィック（暗号化 + ログインゲート）
 ├── reports/                         調査レポート
 │   ├── backend-dart-audit/
