@@ -40,6 +40,7 @@
 | 📸 forAgent スクリーンショット撮影パネル | https://yama-0t0k0.github.io/artifacts/tools/screenshot-audit-launcher/ | 🔒 |
 | 🌕 forAgent 月次まとめ 2026-10（10/01〜10/31）— 3D | https://yama-0t0k0.github.io/artifacts/digests/2026-10/ | 🔒 |
 | 🌕 forAgent 月次まとめ 2026-09（09/01〜09/30）— 3D | https://yama-0t0k0.github.io/artifacts/digests/2026-09/ | 🔒 |
+| 🎞️ forAgent 月次まとめ 2026-11（11/01〜11/30）— 自動スライド | https://yama-0t0k0.github.io/artifacts/digests/2026-11/ | 🔒 |
 | 🎞️ forAgent 週次まとめ 2026-W49（11/30〜12/06）— 自動スライド | https://yama-0t0k0.github.io/artifacts/digests/2026-W49/ | 🔒 |
 | 🪐 forAgent 週次まとめ 2026-W48（11/23〜11/29）— 3D | https://yama-0t0k0.github.io/artifacts/digests/2026-W48/ | 🔒 |
 | 🪐 forAgent 週次まとめ 2026-W47（11/16〜11/22）— 3D | https://yama-0t0k0.github.io/artifacts/digests/2026-W47/ | 🔒 |
@@ -124,6 +125,8 @@ artifacts/
 │   │   └── index.html               月次まとめ 2026-09 — 3D惑星図＋SVG図解（🔒）
 │   ├── 2026-10/
 │   │   └── index.html               月次まとめ 2026-10 — 3D惑星図＋SVG図解（🔒）
+│   ├── 2026-11/
+│   │   └── index.html               月次まとめ 2026-11 — 自動めくりのモーションスライド18枚（🔒）
 │   ├── 2026-W46/
 │   │   └── index.html               週次まとめ 2026-W46 — 3D惑星図＋SVG図解（🔒）
 │   ├── 2026-W47/
